@@ -1,7 +1,7 @@
 name = "ActionModels"
 uuid = "320cf53b-cc3b-4b34-9a10-0ecb113566a3"
-authors = ["Peter Thestrup Waade ptw@cas.au.dk", "Luke Ring luke@cas.au.dk", "Malte Lau Møller", "Christoph Mathys chmathys@cas.au.dk"]
 version = "0.7.3"
+authors = ["Peter Thestrup Waade ptw@cas.au.dk", "Luke Ring luke@cas.au.dk", "Malte Lau Møller", "Christoph Mathys chmathys@cas.au.dk"]
 
 [deps]
 ADTypes = "47edcb42-4c32-4615-8424-f2b9edc5f35b"
@@ -25,7 +25,7 @@ ADTypes = "1.14"
 AxisArrays = "0.4"
 DataFrames = "1.6"
 Distributions = "0.25"
-ForwardDiff = "0.10"
+ForwardDiff = "0.10, 1"
 JLD2 = "0.5.13"
 LogExpFunctions = "0.3"
 Logging = "1"
